@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your sports training session at SRC Sports Academy. Easy online booking system.">
+    <title>Book Online - PENTECOST UNIVERSITY SRC Sports Academy</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- ====================================
+         HEADER & NAVIGATION
+         ==================================== -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="../index.html" aria-label="SRC Sports Academy Home">PENTECOST UNIVERSITY SRC Sports Academy</a>
+                </div>
+                
+                <nav aria-label="Main navigation">
+                    <ul role="menubar">
+                        <li role="presentation"><a href="../index.html" role="menuitem">Home</a></li>
+                        <li role="presentation"><a href="about.html" role="menuitem">About</a></li>
+                        <li role="presentation"><a href="new-activities.html" role="menuitem">New Sports</a></li>
+                        <li role="presentation"><a href="events.html" role="menuitem">Events</a></li>
+                        <li role="presentation"><a href="blog.html" role="menuitem">Blog</a></li>
+                        <li role="presentation"><a href="book-online.html" role="menuitem" aria-current="page">Book Now</a></li>
+                        <li role="presentation"><a href="register.html" role="menuitem">Register</a></li>
+                    </ul>
+                </nav>
+
+                <div class="hamburger" aria-label="Toggle navigation menu" role="button" tabindex="0" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================================
+         PAGE HERO
+         ==================================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Your Training Session</h1>
+            <p>Quick and easy online booking for all sports programs</p>
+        </div>
+    </section>
+
+    <!-- ====================================
+         BOOKING INSTRUCTIONS
+         ==================================== -->
+    <section style="background-color: #f8f9fa;">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>📋 Step 1</h3>
+                        <p>Fill out your details and select your preferred sport and time slot.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>✅ Step 2</h3>
+                        <p>Confirm your booking details and verify your email address.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>🎉 Step 3</h3>
+                        <p>Receive confirmation email with session details and instructions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         BOOKING FORM SECTION
+         ==================================== -->
+    <section>
+        <div class="container" style="max-width: 700px;">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Online Booking Form</h2>
+
+            <div class="card">
+                <div class="card-body">
+                    <form id="booking-form" novalidate aria-label="Sports training booking form">
+                        <!-- Personal Information -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Your Information</h3>
+
+                            <div class="form-group">
+                                <label for="booking-name">Full Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="booking-name" 
+                                    name="name" 
+                                    required 
+                                    aria-required="true"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-email">Email Address *</label>
+                                <input 
+                                    type="email" 
+                                    id="booking-email" 
+                                    name="email" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="email-help"
+                                >
+                                <small id="email-help" style="color: var(--text-light);">Confirmation will be sent to this email</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-phone">Phone Number *</label>
+                                <input 
+                                    type="tel" 
+                                    id="booking-phone" 
+                                    name="phone" 
+                                    required 
+                                    aria-required="true"
+                                    placeholder="(555) 123-4567"
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Session Selection -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Select Your Training</h3>
+
+                            <div class="form-group">
+                                <label for="sport-select">Sport *</label>
+                                <select id="sport-select" name="sport" required aria-required="true" aria-describedby="sport-help">
+                                    <option value="">-- Select a Sport --</option>
+                                    <optgroup label="Existing Programs">
+                                        <option value="football">Football</option>
+                                        <option value="rugby">Rugby</option>
+                                        <option value="ballet">Ballet</option>
+                                        <option value="table-tennis">Table Tennis</option>
+                                        <option value="handball">Handball</option>
+                                        <option value="gymnastics">Gymnastics</option>
+                                    </optgroup>
+                                    <optgroup label="New Programs">
+                                        <option value="wrestling">Wrestling</option>
+                                        <option value="taekwondo">Taekwondo</option>
+                                        <option value="judo">Judo</option>
+                                        <option value="volleyball">Volleyball</option>
+                                    </optgroup>
+                                </select>
+                                <small id="sport-help" style="color: var(--text-light);">Choose the sport you want to train in</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="date-select">Preferred Date *</label>
+                                <input 
+                                    type="date" 
+                                    id="date-select" 
+                                    name="date" 
+                                    required 
+                                    aria-required="true"
+                                    min=""
+                                >
+                                <small style="color: var(--text-light);">Minimum 3 days in advance</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time-select">Preferred Time *</label>
+                                <select id="time-select" name="time" required aria-required="true">
+                                    <option value="">-- Select Time Slot --</option>
+                                    <option value="06:00">6:00 AM - 7:00 AM</option>
+                                    <option value="07:00">7:00 AM - 8:00 AM</option>
+                                    <option value="08:00">8:00 AM - 9:00 AM</option>
+                                    <option value="09:00">9:00 AM - 10:00 AM</option>
+                                    <option value="10:00">10:00 AM - 11:00 AM</option>
+                                    <option value="14:00">2:00 PM - 3:00 PM</option>
+                                    <option value="15:00">3:00 PM - 4:00 PM</option>
+                                    <option value="16:00">4:00 PM - 5:00 PM</option>
+                                    <option value="17:00">5:00 PM - 6:00 PM</option>
+                                    <option value="18:00">6:00 PM - 7:00 PM</option>
+                                    <option value="19:00">7:00 PM - 8:00 PM</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="level-select">Experience Level *</label>
+                                <select id="level-select" name="level" required aria-required="true">
+                                    <option value="">-- Select Your Level --</option>
+                                    <option value="beginner">Beginner (New to sport)</option>
+                                    <option value="intermediate">Intermediate (Some experience)</option>
+                                    <option value="advanced">Advanced (Competitive)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Participant Information -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Participant Details</h3>
+
+                            <div class="form-group">
+                                <label for="participants">Number of Participants *</label>
+                                <input 
+                                    type="number" 
+                                    id="participants" 
+                                    name="participants" 
+                                    value="1" 
+                                    min="1" 
+                                    max="20"
+                                    required 
+                                    aria-required="true"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="age-group-booking">Your Age Group *</label>
+                                <select id="age-group-booking" name="age-group" required aria-required="true">
+                                    <option value="">-- Select Age Group --</option>
+                                    <option value="under-18">Under 18</option>
+                                    <option value="18-25">18-25</option>
+                                    <option value="26-35">26-35</option>
+                                    <option value="36-50">36-50</option>
+                                    <option value="50+">50+</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Special Requirements -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Additional Information</h3>
+
+                            <div class="form-group">
+                                <label for="special-needs">Special Requirements or Medical Conditions</label>
+                                <textarea 
+                                    id="special-needs" 
+                                    name="special-needs" 
+                                    placeholder="Tell us if you have any injuries, allergies, or special needs we should know about"
+                                    aria-describedby="special-needs-help"
+                                ></textarea>
+                                <small id="special-needs-help" style="color: var(--text-light);">Optional - helps us provide better support</small>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="checkbox" id="sign-waiver" name="waiver" required aria-required="true">
+                                <label for="sign-waiver">I understand and accept the liability waiver and health & safety guidelines *</label>
+                            </div>
+                        </div>
+
+                        <!-- CAPTCHA Verification -->
+                        <div style="margin-bottom: 1.5rem; padding: 1rem; background-color: #fff3cd; border-radius: 5px; border-left: 4px solid var(--warning-color);">
+                            <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">Security Verification</h3>
+                            <div class="form-group">
+                                <label for="captcha-question">Solve: <span id="captcha-question">Please wait...</span></label>
+                                <input 
+                                    type="number" 
+                                    id="captcha-answer" 
+                                    name="captcha-answer" 
+                                    placeholder="Enter your answer" 
+                                    required
+                                    aria-required="true"
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="submit" class="btn btn-primary" style="flex: 1;">Complete Booking</button>
+                            <button type="reset" class="btn btn-outline" style="flex: 1;">Clear Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Success Message (Hidden by default) -->
+            <div id="booking-success" class="hidden" style="margin-top: 2rem; padding: 1.5rem; background-color: var(--success-color); color: white; border-radius: 5px; text-align: center;">
+                <h3>✓ Booking Confirmed!</h3>
+                <p>Your booking has been submitted successfully. A confirmation email with session details will be sent to your email address.</p>
+                <p style="margin-top: 1rem; font-size: 0.95rem;"><strong>Please check your email within 5 minutes.</strong></p>
+                <a href="../index.html" class="btn" style="background-color: white; color: var(--primary-color); margin-top: 1rem;">Return to Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         IMPORTANT INFORMATION
+         ==================================== -->
+    <section style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">Important Information</h2>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Cancellation Policy</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>Cancellations must be made at least 24 hours before your session. Cancellations made less than 24 hours before the session may incur a charge.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>What to Bring</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul style="margin-left: 1.5rem;">
+                            <li>Comfortable athletic clothing</li>
+                            <li>Athletic shoes appropriate for your sport</li>
+                            <li>Water bottle</li>
+                            <li>Optional: Personal protective equipment</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Health & Safety</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>All participants must be in good health. If you have recent injuries or health concerns, please consult with a doctor before booking.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Arrival Instructions</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>Please arrive 15 minutes early for your first session to complete registration and meet your coach. Parking instructions will be sent in confirmation email.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         FOOTER
+         ==================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>PENTECOST UNIVERSITY SRC Sports Academy is committed to promoting sports excellence and community engagement.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: woraealexander@gmail.com</li>
+                        <li>Phone: +233596123494</li>
+                        <li>Location: PENTECOST UNIVERSITY Campus</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com/srcacademy" aria-label="Facebook">f</a>
+                        <a href="https://twitter.com/srcacademy" aria-label="Twitter">𝕏</a>
+                        <a href="https://instagram.com/srcacademy" aria-label="Instagram">📷</a>
+                        <a href="https://youtube.com/srcacademy" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 PENTECOST UNIVERSITY SRC Sports Academy. All rights reserved. | 👥 Visitors: <span id="visitor-counter">0</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3gJwYpMe3p4C1Xn4G9ANOU5RkQ1c1wB2aBRvYTMXxcI=" crossorigin="anonymous"></script>
+    <script src="../assets/js/script.js"></script>
+    <script>
+        // Set minimum date to 3 days from now
+        const dateInput = document.getElementById('date-select');
+        const today = new Date();
+        const minDate = new Date(today.getTime() + 3 * 24 * 60 * 60 * 1000);
+        const maxDate = new Date(today.getTime() + 60 * 24 * 60 * 60 * 1000);
+        
+        dateInput.min = minDate.toISOString().split('T')[0];
+        dateInput.max = maxDate.toISOString().split('T')[0];
+
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            if (!validateForm('booking-form')) {
+                showNotification('Please fill in all required fields.', 'error');
+                return;
+            }
+
+            // Check waiver
+            if (!document.getElementById('sign-waiver').checked) {
+                showNotification('You must accept the liability waiver to proceed.', 'error');
+                return;
+            }
+
+            // Validate CAPTCHA
+            if (!validateCaptcha()) {
+                return;
+            }
+
+            // Collect form data
+            const formData = new FormData(this);
+            console.log('Booking submitted:', Object.fromEntries(formData));
+
+            // Show success message
+            document.getElementById('booking-form').parentElement.classList.add('hidden');
+            document.getElementById('booking-success').classList.remove('hidden');
+            
+            showNotification('Booking confirmed! Check your email for details.', 'success');
+
+            // Reset form
+            setTimeout(() => {
+                this.reset();
+                generateCaptcha();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>

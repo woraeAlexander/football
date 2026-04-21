@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SRC Sports Academy - Explore diverse sports programs including wrestling, taekwondo, judo, volleyball, football, rugby, ballet, table tennis, handball, and gymnastics.">
+    <meta name="keywords" content="sports academy, university sports, wrestling, taekwondo, judo, volleyball, football, rugby">
+    <title>PENTECOST UNIVERSITY SRC Sports Academy - Premier Sports Training Platform</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body>
+    <!-- ====================================
+         HEADER & NAVIGATION
+         ==================================== -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html" aria-label="SRC Sports Academy Home">PENTECOST UNIVERSITY SRC Sports Academy</a>
+                </div>
+                
+                <!-- Navigation Menu -->
+                <nav aria-label="Main navigation">
+                    <ul role="menubar">
+                        <li role="presentation"><a href="index.html" role="menuitem">Home</a></li>
+                        <li role="presentation"><a href="pages/about.html" role="menuitem">About</a></li>
+                        <li role="presentation"><a href="pages/new-activities.html" role="menuitem">New Sports</a></li>
+                        <li role="presentation"><a href="pages/events.html" role="menuitem">Events</a></li>
+                        <li role="presentation"><a href="pages/blog.html" role="menuitem">Blog</a></li>
+                        <li role="presentation"><a href="pages/book-online.html" role="menuitem">Book Now</a></li>
+                        <li role="presentation"><a href="pages/register.html" role="menuitem">Register</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Hamburger Menu -->
+                <div class="hamburger" aria-label="Toggle navigation menu" role="button" tabindex="0" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================================
+         HERO SECTION
+         ==================================== -->
+    <section class="hero" id="hero">
+  <video autoplay muted loop playsinline>
+  <source src="https://cdn.coverr.co/videos/coverr-soccer-player-training-1572/1080p.mp4" type="video/mp4">
+</video>
+            
+            <h1> Welcome to PENTECOST UNIVERSITY SRC Sports Academy</h1>
+            <p>Discover Excellence in Sports Training & Development</p>
+            <a href="pages/book-online.html" class="btn btn-accent">Book Your Training Now</a>
+        </div>
+    </section>
+
+    <!-- ====================================
+         SEARCH BAR
+         ==================================== -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-row" role="search">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    placeholder="Search for sports, events, or programs..." 
+                    aria-label="Search sports programs and events"
+                >
+                <button id="search-btn" class="btn btn-primary">Search</button>
+            </div>
+            <div id="search-results"></div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         LATEST SPORTS UPDATES
+         ==================================== -->
+    <section class="section-alt">
+        <div class="container">
+            <h2 class="section-headline">Latest Sports Updates</h2>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Sports News & Highlights</h3>
+                        <p>Stay updated with the latest sports news, Olympic highlights, and academy achievements.</p>
+                        <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Sports Highlights" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <h3>Follow Us on Twitter</h3>
+                        <p>Get real-time updates, event announcements, and community highlights.</p>
+                        <a class="twitter-timeline" data-width="100%" data-height="400" href="https://twitter.com/PentecostUniSRC?ref_src=twsrc%5Etfw">Tweets by PentecostUniSRC</a> 
+                        <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         SPORTS OFFERINGS SECTION
+         ==================================== -->
+    <section id="sports-offerings">
+        <div class="container">
+            <h2 class="section-headline">Our Sports Programs</h2>
+            
+            <div class="grid grid-3">
+                <!-- Existing Sports -->
+                <div class="card" data-searchable data-title="Football Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Aerial_Football_-_Don%27t_Touch_the_Ground_-_Play_and_Africa.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>⚽ Football</h3>
+                        <p>Professional football training for all skill levels. Join our competitive teams and develop your match-winning strategies.</p>
+                        <a href="pages/events.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Rugby Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Rugby_Nederland_-_Zuid-Afrika_Weeknummer_72-02_-_Open_Beelden_-_12820.ogv" type="video/ogg">
+                    </video>
+                    <div class="card-body">
+                        <h3>🏉 Rugby</h3>
+                        <p>Build strength and teamwork through rugby. Experience intense training and competitive tournaments.</p>
+                        <a href="pages/events.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Ballet Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Gimnasia.ogv" type="video/ogg">
+                    </video>
+                    <div class="card-body">
+                        <h3>🩰 Ballet</h3>
+                        <p>Master classical ballet technique and grace. Perfect for dancers of all backgrounds and experience levels.</p>
+                        <a href="pages/events.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Table Tennis Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Karate.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>🏓 Table Tennis</h3>
+                        <p>Develop precision and speed in table tennis. Compete at various levels in our well-equipped facilities.</p>
+                        <a href="pages/events.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                    
+                <div class="card" data-searchable data-title="Handball Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Runners.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>🤝 Handball</h3>
+                        <p>High-energy handball training combining strength and tactical skill. Perfect for team players.</p>
+                        <a href="pages/events.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Gymnastics Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Gimnasia.ogv" type="video/ogg">
+                    </video>
+                    <div class="card-body">
+                        <h3>🤸 Gymnastics</h3>
+                        <p>Develop flexibility, strength, and body control through gymnastics. Programs for beginners to advanced.</p>
+                        <a href="pages/events.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         NEW SPORTS HIGHLIGHT
+         ==================================== -->
+    <section class="section-alt">
+        <div class="container">
+            <h2 class="section-headline">🆕 New Sports Programs</h2>
+            
+            <div class="grid grid-2">
+                <div class="card" data-searchable data-title="Wrestling Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Karate.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>Wrestling</h3>
+                        <p>Master the ancient art of wrestling. Build strength, discipline, and competitive spirit.</p>
+                        <a href="pages/new-activities.html" class="btn btn-accent">Explore</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Taekwondo Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Karate.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>Taekwondo</h3>
+                        <p>Learn Korean martial arts excellence. Develop discipline, focus, and self-defense skills.</p>
+                        <a href="pages/new-activities.html" class="btn btn-accent">Explore</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Judo Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Karate.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>Judo</h3>
+                        <p>Experience the way of gentleness. Build technique and confidence through judo training.</p>
+                        <a href="pages/new-activities.html" class="btn btn-accent">Explore</a>
+                    </div>
+                </div>
+
+                <div class="card" data-searchable data-title="Volleyball Program">
+                    <video class="card-bg-video" autoplay muted loop>
+                        <source src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Runners.webm" type="video/webm">
+                    </video>
+                    <div class="card-body">
+                        <h3>Volleyball</h3>
+                        <p>Spike, set, and score! Join our volleyball teams and compete at various levels.</p>
+                        <a href="pages/new-activities.html" class="btn btn-accent">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-row">
+                <a href="pages/new-activities.html" class="btn btn-primary">View All New Sports</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         HIGHLIGHTS SECTION
+         ==================================== -->
+    <section id="highlights">
+        <div class="container">
+            <h2 class="section-headline">Why Choose PENTECOST UNIVERSITY SRC Sports Academy?</h2>
+            
+            <div class="grid grid-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>Expert Coaches</h3>
+                        <p>Learn from experienced coaches with professional backgrounds in their respective sports.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>State-of-the-Art Facilities</h3>
+                        <p>Train in modern facilities equipped with the latest sports equipment and technology.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>Community Focused</h3>
+                        <p>Be part of a vibrant sports community that promotes excellence and mutual growth.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>Competitive Opportunities</h3>
+                        <p>Participate in tournaments and competitions at various levels of competition.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>Flexible Schedules</h3>
+                        <p>Training programs designed to fit your lifestyle with multiple session times.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>Personal Development</h3>
+                        <p>Beyond sports skills, develop teamwork, leadership, and personal discipline.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         TESTIMONIALS SECTION
+         ==================================== -->
+    <section class="section-alt">
+        <div class="container">
+            <h2 class="section-headline">Success Stories</h2>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-body">
+                        <p><em>"Joining PENTECOST UNIVERSITY SRC Sports Academy transformed my athletic journey. The coaches are incredible and the facilities are top-notch!"</em></p>
+                        <p><strong>- Sarah M., Football Player</strong></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <p><em>"The community spirit at the academy is amazing. I've made lasting friendships while improving my skills."</em></p>
+                        <p><strong>- James K., Rugby Athlete</strong></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <p><em>"Taekwondo training gave me confidence and discipline. Highly recommended for anyone looking to grow!"</em></p>
+                        <p><strong>- Maria L., Taekwondo Student</strong></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <p><em>"The booking system is convenient and the staff is always helpful. Best decision I made!"</em></p>
+                        <p><strong>- Ahmed H., Judo Practitioner</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         CTA SECTION
+         ==================================== -->
+    <section class="highlight-banner">
+        <div class="container">
+            <h2 class="text-white mb-3">Ready to Start Your Journey?</h2>
+            <p class="text-soft section-copy">Join SRC Sports Academy today and become part of our growing community.</p>
+            <div class="button-row">
+                <a href="pages/register.html" class="btn btn-accent">Register Now</a>
+                <a href="pages/book-online.html" class="btn btn-outline">Book a Session</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         FOOTER
+         ==================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>PENTECOST UNIVERSITY SRC Sports Academy is committed to promoting sports excellence and community engagement through world-class training and facilities.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="pages/events.html">Events</a></li>
+                        <li><a href="pages/blog.html">Blog</a></li>
+                        <li><a href="pages/new-activities.html">New Sports</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="pages/register.html">Register</a></li>
+                        <li><a href="pages/book-online.html">Book Online</a></li>
+                        <li><a href="pages/register.html">Newsletter</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com/srcacademy" aria-label="Facebook">f</a>
+                        <a href="https://twitter.com/srcacademy" aria-label="Twitter">𝕏</a>
+                        <a href="https://instagram.com/srcacademy" aria-label="Instagram">📷</a>
+                        <a href="https://youtube.com/srcacademy" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 PENTECOST UNIVERSITY SRC Sports Academy. All rights reserved. | 👥 Visitors: <span id="visitor-counter">0</span> | <a href="#" class="footer-link">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3gJwYpMe3p4C1Xn4G9ANOU5RkQ1c1wB2aBRvYTMXxcI=" crossorigin="anonymous"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

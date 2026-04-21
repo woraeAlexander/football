@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register as a member of SRC Sports Academy and stay updated with our newsletter.">
+    <title>Register - SRC Sports Academy</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- ====================================
+         HEADER & NAVIGATION
+         ==================================== -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="../index.html" aria-label="SRC Sports Academy Home">SRC Sports Academy</a>
+                </div>
+                
+                <nav aria-label="Main navigation">
+                    <ul role="menubar">
+                        <li role="presentation"><a href="../index.html" role="menuitem">Home</a></li>
+                        <li role="presentation"><a href="about.html" role="menuitem">About</a></li>
+                        <li role="presentation"><a href="new-activities.html" role="menuitem">New Sports</a></li>
+                        <li role="presentation"><a href="events.html" role="menuitem">Events</a></li>
+                        <li role="presentation"><a href="blog.html" role="menuitem">Blog</a></li>
+                        <li role="presentation"><a href="book-online.html" role="menuitem">Book Now</a></li>
+                        <li role="presentation"><a href="register.html" role="menuitem" aria-current="page">Register</a></li>
+                    </ul>
+                </nav>
+
+                <div class="hamburger" aria-label="Toggle navigation menu" role="button" tabindex="0" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================================
+         PAGE HERO
+         ==================================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Join Our Community</h1>
+            <p>Register to access exclusive programs and stay connected</p>
+        </div>
+    </section>
+
+    <!-- ====================================
+         REGISTRATION CONTENT
+         ==================================== -->
+    <section>
+        <div class="container" style="max-width: 700px;">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Create Your Account</h2>
+
+            <div class="card">
+                <div class="card-body">
+                    <form id="registration-form" novalidate aria-label="User registration form">
+                        <!-- Personal Information -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Personal Information</h3>
+
+                            <div class="form-group">
+                                <label for="first-name">First Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="first-name" 
+                                    name="first-name" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="first-name-help"
+                                >
+                                <small id="first-name-help" style="color: var(--text-light);">Enter your first name</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="last-name">Last Name *</label>
+                                <input 
+                                    type="text" 
+                                    id="last-name" 
+                                    name="last-name" 
+                                    required 
+                                    aria-required="true"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    aria-required="true"
+                                    aria-describedby="email-help"
+                                >
+                                <small id="email-help" style="color: var(--text-light);">We'll use this to send confirmations and updates</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    placeholder="(Optional)"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="age-group">Age Group *</label>
+                                <select id="age-group" name="age-group" required aria-required="true">
+                                    <option value="">-- Select Age Group --</option>
+                                    <option value="under-18">Under 18</option>
+                                    <option value="18-25">18-25</option>
+                                    <option value="26-35">26-35</option>
+                                    <option value="36-50">36-50</option>
+                                    <option value="50+">50+</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Sports Interest -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Sports of Interest</h3>
+                            <fieldset>
+                                <legend style="font-weight: 600; margin-bottom: 0.5rem;">Select which sports you're interested in *</legend>
+                                
+                                <div class="form-check">
+                                    <input type="checkbox" id="football" name="sports" value="football">
+                                    <label for="football">Football</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="rugby" name="sports" value="rugby">
+                                    <label for="rugby">Rugby</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="wrestling" name="sports" value="wrestling">
+                                    <label for="wrestling">Wrestling</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="taekwondo" name="sports" value="taekwondo">
+                                    <label for="taekwondo">Taekwondo</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="judo" name="sports" value="judo">
+                                    <label for="judo">Judo</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="volleyball" name="sports" value="volleyball">
+                                    <label for="volleyball">Volleyball</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="ballet" name="sports" value="ballet">
+                                    <label for="ballet">Ballet</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="table-tennis" name="sports" value="table-tennis">
+                                    <label for="table-tennis">Table Tennis</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="handball" name="sports" value="handball">
+                                    <label for="handball">Handball</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="checkbox" id="gymnastics" name="sports" value="gymnastics">
+                                    <label for="gymnastics">Gymnastics</label>
+                                </div>
+                            </fieldset>
+                        </div>
+
+                        <!-- Newsletter & Preferences -->
+                        <div style="margin-bottom: 1.5rem; padding: 1rem; background-color: #f8f9fa; border-radius: 5px;">
+                            <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Stay Connected</h3>
+                            
+                            <div class="form-check">
+                                <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                <label for="newsletter">Subscribe to our newsletter for updates, events, and special offers</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="checkbox" id="sms" name="sms">
+                                <label for="sms">Receive SMS notifications about upcoming events (optional)</label>
+                            </div>
+                        </div>
+
+                        <!-- CAPTCHA Verification -->
+                        <div style="margin-bottom: 1.5rem; padding: 1rem; background-color: #fff3cd; border-radius: 5px; border-left: 4px solid var(--warning-color);">
+                            <h3 style="font-size: 1rem; margin-bottom: 0.5rem;">Security Verification</h3>
+                            <div class="form-group">
+                                <label for="captcha-question">Solve: <span id="captcha-question">Please wait...</span></label>
+                                <input 
+                                    type="number" 
+                                    id="captcha-answer" 
+                                    name="captcha-answer" 
+                                    placeholder="Enter your answer" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="captcha-help"
+                                >
+                                <small id="captcha-help" style="color: var(--text-light);">This helps us verify you're human</small>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Conditions -->
+                        <div style="margin-bottom: 1.5rem;">
+                            <div class="form-check">
+                                <input type="checkbox" id="terms" name="terms" required aria-required="true">
+                                <label for="terms">I agree to the <a href="#" style="color: var(--secondary-color);">Terms and Conditions</a> and <a href="#" style="color: var(--secondary-color);">Privacy Policy</a> *</label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="submit" class="btn btn-primary" style="flex: 1;">Create Account</button>
+                            <button type="reset" class="btn btn-outline" style="flex: 1;">Clear Form</button>
+                        </div>
+
+                        <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+                            Already registered? <a href="#login" style="color: var(--secondary-color); font-weight: 600;">Login here</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Success Message (Hidden by default) -->
+            <div id="registration-success" class="hidden" style="margin-top: 2rem; padding: 1.5rem; background-color: var(--success-color); color: white; border-radius: 5px; text-align: center;">
+                <h3>Welcome to SRC Sports Academy!</h3>
+                <p>Your registration was successful. Check your email for confirmation and next steps.</p>
+                <a href="../index.html" class="btn" style="background-color: white; color: var(--primary-color); margin-top: 1rem;">Return to Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         BENEFITS SECTION
+         ==================================== -->
+    <section style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">Benefits of Registration</h2>
+            
+            <div class="grid grid-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>📅 Access Events</h3>
+                        <p>Get early access to events, tournaments, and exclusive training sessions.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>📢 Weekly Updates</h3>
+                        <p>Receive newsletters with tips, schedules, achievements, and community news.</p>
+                    </div>
+                </div>
+
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h3>🎓 Member Discounts</h3>
+                        <p>Enjoy exclusive discounts on training programs and academy merchandise.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================
+         FOOTER
+         ==================================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>SRC Sports Academy is committed to promoting sports excellence and community engagement.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: woraealexander@gmail.com</li>
+                        <li>Phone: +233596123494</li>
+                        <li>Location: PENTECOST UNIVERSITY Campus</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com/srcacademy" aria-label="Facebook">f</a>
+                        <a href="https://twitter.com/srcacademy" aria-label="Twitter">𝕏</a>
+                        <a href="https://instagram.com/srcacademy" aria-label="Instagram">📷</a>
+                        <a href="https://youtube.com/srcacademy" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 SRC Sports Academy. All rights reserved. | 👥 Visitors: <span id="visitor-counter">0</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3gJwYpMe3p4C1Xn4G9ANOU5RkQ1c1wB2aBRvYTMXxcI=" crossorigin="anonymous"></script>
+    <script src="../assets/js/script.js"></script>
+    <script>
+        document.getElementById('registration-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            if (!validateForm('registration-form')) {
+                showNotification('Please fill in all required fields correctly.', 'error');
+                return;
+            }
+
+            // Validate CAPTCHA
+            if (!validateCaptcha()) {
+                return;
+            }
+
+            // Check terms
+            if (!document.getElementById('terms').checked) {
+                showNotification('You must agree to the terms and conditions.', 'error');
+                return;
+            }
+
+            // Simulate form submission
+            const formData = new FormData(this);
+            console.log('Registration submitted:', Object.fromEntries(formData));
+
+            // Show success message
+            document.getElementById('registration-form').parentElement.classList.add('hidden');
+            document.getElementById('registration-success').classList.remove('hidden');
+            
+            showNotification('Registration completed! Check your email for confirmation.', 'success');
+
+            // Reset form for next use
+            setTimeout(() => {
+                this.reset();
+                generateCaptcha();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
